@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-11-18T06:44:27.432Z",
+  "updatedAt": "2026-11-26T13:12:31.245Z",
   "items": [
+    {
+      "id": "1795698743010",
+      "title": "토퍼형 탄소매트",
+      "count": 10,
+      "color": "amber"
+    },
     {
       "id": "1794966436404",
       "title": "에어프라이어 네이비",
@@ -16,13 +22,13 @@
     {
       "id": "1794966416766",
       "title": "일월 더블",
-      "count": 0,
+      "count": 7,
       "color": "emerald"
     },
     {
       "id": "1794966413278",
       "title": "일월 싱글",
-      "count": 4,
+      "count": 6,
       "color": "emerald"
     },
     {
@@ -34,23 +40,27 @@
     {
       "id": "1794966381923",
       "title": "패딩솜 크림싱글",
-      "count": 2,
+      "count": 6,
       "color": "blue"
     },
     {
       "id": "1794966371971",
       "title": "패딩솜 모카더블",
-      "count": 2,
+      "count": 4,
       "color": "blue"
     },
     {
       "id": "1794966366974",
       "title": "패딩솜 모카싱글",
-      "count": 3,
+      "count": 1,
       "color": "blue"
     }
   ],
   "vocab": [
+    {
+      "title": "토퍼형 탄소매트",
+      "color": "amber"
+    },
     {
       "title": "에어프라이어 네이비",
       "color": "purple"
